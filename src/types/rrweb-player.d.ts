@@ -31,7 +31,9 @@ declare module "rrweb-player" {
 
   class RrwebPlayer {
     constructor(options: { target: Element; props: RrwebPlayerProps });
+    $set(props: Partial<RrwebPlayerProps>): void;
     $destroy(): void;
+    triggerResize(): void;
     addEventListener(event: string, handler: (e: CustomEvent) => void): void;
     play(): void;
     pause(): void;
